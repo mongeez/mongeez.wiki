@@ -1,4 +1,8 @@
 Welcome to the mongeez wiki!
+### What is mongeez?
+
+### Checkout the powerpoint presentation with usage example
+
 ###  Join the user group
 http://groups.google.com/group/mongeez-users?hl=en
 
