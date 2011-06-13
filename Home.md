@@ -22,5 +22,5 @@ Internal versions - https://oss.sonatype.org/content/groups/public/
 	 </dependency>
 
 ### Or download mongeez from
-https://oss.sonatype.org/content/groups/public/org/mongeez/mongeez/0.9.1/
+repo1.maven.org - http://search.maven.org/#browse%7C1196743083
 
