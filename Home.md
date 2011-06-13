@@ -12,6 +12,7 @@ http://groups.google.com/group/mongeez-dev?hl=en
 
 ### Add mongeez to your project
 Maven repo for releases - http://repo1.maven.org/maven2/
+
 Internal versions - https://oss.sonatype.org/content/groups/public/
 
 	 <dependency>
