@@ -26,12 +26,12 @@
 
 ### Run the code directly
 {
-Mongeez mongeez = new Mongeez();
-mongeez.setFile(
-       new ClassPathResource(”/path_to/mongeez.xml"));
-mongeez.setMongo(new Mongo(host, port));
-mongeez.setDbName(”yourDbName");
-mongeez.process();
+`Mongeez mongeez = new Mongeez();`
+`mongeez.setFile(`
+`       new ClassPathResource(”/path_to/mongeez.xml"));`
+`mongeez.setMongo(new Mongo(host, port));`
+`mongeez.setDbName(”yourDbName");`
+`mongeez.process();`
 }
 ### Run it using Spring Integration
 {
