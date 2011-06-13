@@ -25,14 +25,16 @@
 </changeFiles>
 
 ### Run the code directly
+{
 Mongeez mongeez = new Mongeez();
 mongeez.setFile(
        new ClassPathResource(”/path_to/mongeez.xml"));
 mongeez.setMongo(new Mongo(host, port));
 mongeez.setDbName(”yourDbName");
 mongeez.process();
-
+}
 ### Run it using Spring Integration
+{
    <bean id="mongoUri" class="com.mongodb.MongoURI">
        <constructor-arg value="${mongodb.uri}"/>
    </bean>
@@ -47,3 +49,4 @@ mongeez.process();
        <property name="dbName" value="${db.name}"/>
        <property name="file" value="classpath:com/secondmarket/mongo/mongeez.xml"/>
    </bean>
+}
