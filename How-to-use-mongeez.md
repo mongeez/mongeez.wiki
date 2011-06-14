@@ -33,4 +33,6 @@
     mongeez.process();
 
 ### Executing the code using Spring integration
-what
+    <bean id="mongoUri" class="com.mongodb.MongoURI">
+        <constructor-arg value="${mongodb.uri}"/>
+    </bean>
