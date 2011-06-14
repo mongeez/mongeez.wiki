@@ -1,5 +1,5 @@
 Welcome to the mongeez wiki!
-### What is mongeez?
+### What is [mongeez](https://github.com/secondmarket/mongeez/wiki/Overview-of-mongeez)?
 
 ### Checkout the powerpoint presentation with usage example
 
