@@ -33,21 +33,15 @@
     mongeez.process();
 
 ### Executing the code using Spring integration
-    <mongoChangeLog>
-    <changeSet changeId="ChangeSet-1" author="mlysaght">
-        <script>
-            db.organization.insert({
-               "Organization" : "10Gen”, "Location" : "NYC”, DateFounded : {"Year" : 2008, "Month" : 01, "day" :01}});
-            db.organization.insert({
-     "Organization" : "SecondMarket”, "Location" : "NYC”, DateFounded : {"Year" : 2004, "Month" : 5, "day" :4}});
-        </script>
-    </changeSet>
-    <changeSet changeId="ChangeSet-2" author="mlysaght">
-        <script>
-            db.user.insert({ "Name" : "Michael Lysaght"});
-        </script>
-        <script>
-            db.user.insert({ "Name" : "Oleksii Iepishkin"});
-        </script>
-    </changeSet>
-    </mongoChangeLog>
+    <bean id="mongoUri" class="com.mongodb.MongoURI">
+        <constructor-arg value="${mongodb.uri}"/>
+    </bean>
+    <bean id="mongo" class="com.mongodb.Mongo">
+        <constructor-arg ref="mongoUri"/>
+    </bean>
+    <bean id="mongeez" class="org.mongeez.MongeezRunner">
+        <property name="mongo" ref="mongo"/>
+        <property name="executeEnabled" value="${migrate}"/>
+        <property name="dbName" value="${db.name}"/>
+        <property name="file" value="classpath:com/secondmarket/mongo/mongeez.xml"/>
+    </bean>
