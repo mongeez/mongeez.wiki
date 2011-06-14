@@ -1,4 +1,3 @@
-### Welcome to the mongeez wiki!
 ### Useful Links
 [Overview of mongeez](https://github.com/secondmarket/mongeez/wiki/Overview-of-mongeez)
 
