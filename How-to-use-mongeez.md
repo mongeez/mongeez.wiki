@@ -19,20 +19,20 @@
         </changeSet>
     </mongoChangeLog>
 
-### create a mongeez.xml file that include all changelogs
+### Create a mongeez.xml file that include all changelogs
     <changeFiles>
         <file path="changeset1.xml"/>
         <file path="changeset2.xml"/>
     </changeFiles>
 
-### Executing the code directly
+### Execute the code directly
     Mongeez mongeez = new Mongeez();
     mongeez.setFile(new ClassPathResource(”/path_to/mongeez.xml"));
     mongeez.setMongo(new Mongo(host, port));
     mongeez.setDbName(”yourDbName");
     mongeez.process();
 
-### Executing the code using Spring integration
+### Execute the code using Spring integration
     <bean id="mongoUri" class="com.mongodb.MongoURI">
         <constructor-arg value="${mongodb.uri}"/>
     </bean>
