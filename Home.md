@@ -1,5 +1,5 @@
 Welcome to the mongeez wiki!
-### [Overview of mongeez ?](https://github.com/secondmarket/mongeez/wiki/Overview-of-mongeez)
+### [Overview of mongeez](https://github.com/secondmarket/mongeez/wiki/Overview-of-mongeez)
 
 ### Checkout the powerpoint presentation with usage example
 
