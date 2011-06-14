@@ -1,6 +1,7 @@
 ### Welcome to the mongeez wiki!
 ### Useful Links
 [Overview of mongeez](https://github.com/secondmarket/mongeez/wiki/Overview-of-mongeez)
+
 [How to use mongeez](https://github.com/secondmarket/mongeez/wiki/How-to-use-mongeez)
 
 ###  Join the user group
