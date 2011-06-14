@@ -1,7 +1,7 @@
-Welcome to the mongeez wiki!
-### [Overview of mongeez](https://github.com/secondmarket/mongeez/wiki/Overview-of-mongeez)
-
-### Checkout the powerpoint presentation with usage example
+### Welcome to the mongeez wiki!
+### Useful Links
+[Overview of mongeez](https://github.com/secondmarket/mongeez/wiki/Overview-of-mongeez)
+[How to use mongeez](https://github.com/secondmarket/mongeez/wiki/How-to-use-mongeez)
 
 ###  Join the user group
 http://groups.google.com/group/mongeez-users?hl=en
