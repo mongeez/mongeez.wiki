@@ -29,7 +29,7 @@
     Mongeez mongeez = new Mongeez();
     mongeez.setFile(new ClassPathResource(”/path_to/mongeez.xml"));
     mongeez.setMongo(new Mongo(host, port));
-    mongeez.setDbName(”yourDbName");
+    mongeez.setDbName(”${yourDbName}");
     mongeez.process();
 
 ### Executing the code using Spring integration
