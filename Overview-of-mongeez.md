@@ -1,5 +1,5 @@
 ### Why mongeez?
-mongeez allows you to manage change of your mongo documents and propagate these changes in sync with your code changes when you preform deployments.
+mongeez allows you to manage change of your mongo documents and propagate these changes in sync with your code changes when you perform deployments.
 
 ### What does mongeez do?
 * It allows you to group mongoDB changes using javascript syntax into changesets in an xml file
