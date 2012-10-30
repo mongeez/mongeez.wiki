@@ -1,4 +1,6 @@
-### Create Changelogs in the following format
+### Create change logs in one of the two following formats
+
+XML (use .xml file name extension)
 
     <mongoChangeLog>
         <changeSet changeId="ChangeSet-1" author="mlysaght">
@@ -19,11 +21,27 @@
         </changeSet>
     </mongoChangeLog>
 
-### Create a mongeez.xml file that include all changelogs
+JavaScript (use .js file name extension)
+
+    //mongeez formatted javascript
+    //changeset mlysaght:ChangeSet-1
+    db.organization.insert({
+        "Name" : "10Gen", "Location" : "NYC", DateFounded : {"Year" : 2008, "Month" : 01, "day" :01}
+    });
+    db.organization.insert({
+        "Name" : "SecondMarket", "Location" : "NYC", DateFounded : {"Year" : 2004, "Month" : 05, "day" :04}
+    });
+    //changeset mlysaght:ChangeSet-2
+    db.user.insert({ "Name" : "Michael Lysaght"});
+    db.user.insert({ "Name" : "Oleksii Iepishkin"});
+
+### Create a mongeez.xml file that include all change logs
     <changeFiles>
         <file path="changeset1.xml"/>
         <file path="changeset2.xml"/>
     </changeFiles>
+
+You can mix and match XML and JavaScript change log files freely.
 
 ### Execute the code directly
     Mongeez mongeez = new Mongeez();
