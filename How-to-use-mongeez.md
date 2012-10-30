@@ -23,7 +23,7 @@ XML (use .xml file name extension)
 </mongoChangeLog>
 ```
 
-JavaScript (use .js file name extension)
+[JavaScript](JavaScript-Change-Log-Format) (use .js file name extension)
 
 ```javascript
 //mongeez formatted javascript
