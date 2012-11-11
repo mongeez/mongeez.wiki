@@ -75,6 +75,17 @@ mongeez.process();
     <property name="file" value="classpath:com/secondmarket/mongo/mongeez.xml"/>
 </bean>
 ```
+or if you need to do mongo authentication replace mongeez bean definition with
+```xml
+<bean id="mongeez" class="org.mongeez.MongeezRunner">
+    <property name="mongo" ref="mongo"/>
+    <property name="userName" value="${mongodb.username}"/>
+    <property name="password" value="${mongodb.password}"/>
+    <property name="executeEnabled" value="${migrate}"/>
+    <property name="dbName" value="${db.name}"/>
+    <property name="file" value="classpath:com/secondmarket/mongo/mongeez.xml"/>
+</bean>
+```
 
 ### Maven integration
 
