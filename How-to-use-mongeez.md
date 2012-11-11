@@ -7,9 +7,9 @@ XML (use .xml file name extension)
     <changeSet changeId="ChangeSet-1" author="mlysaght">
         <script>
             db.organization.insert({
-              "Name" : "10Gen”, "Location" : "NYC”, DateFounded : {"Year":2008, "Month":01, "day":01}});
+              "Name" : "10Gen", "Location" : "NYC", DateFounded : {"Year":2008, "Month":01, "day":01}});
             db.organization.insert({
-              "Name" : "SecondMarket”, "Location" : "NYC”, DateFounded : {"Year":2004, "Month":5, "day":4}});
+              "Name" : "SecondMarket", "Location" : "NYC", DateFounded : {"Year":2004, "Month":5, "day":4}});
         </script>
     </changeSet>
     <changeSet changeId="ChangeSet-2" author="mlysaght">
@@ -52,9 +52,9 @@ You can mix and match XML and JavaScript change log files freely.
 ### Execute the code directly
 ```java
 Mongeez mongeez = new Mongeez();
-mongeez.setFile(new ClassPathResource(”/path_to/mongeez.xml"));
+mongeez.setFile(new ClassPathResource("/path_to/mongeez.xml"));
 mongeez.setMongo(new Mongo(host, port));
-mongeez.setDbName(”yourDbName");
+mongeez.setDbName("yourDbName");
 mongeez.process();
 ```
 
