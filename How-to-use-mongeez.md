@@ -1,6 +1,6 @@
 ### Create change logs in one of the two following formats
 
-XML (use .xml file name extension)
+XML (use .xml file name extension). No xsd or dtd defined yet (work in progress). Just follow this example:
 
 ```xml
 <mongoChangeLog>
@@ -23,7 +23,7 @@ XML (use .xml file name extension)
 </mongoChangeLog>
 ```
 
-[JavaScript](JavaScript-Change-Log-Format) (use .js file name extension)
+JavaScript (use .js file name extension). Detailed explanation is [here](JavaScript-Change-Log-Format).
 
 ```javascript
 //mongeez formatted javascript
