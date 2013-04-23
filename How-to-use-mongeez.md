@@ -89,15 +89,15 @@ or if you need to do mongo authentication replace mongeez bean definition with
 
 ### Maven integration
 
-Maven Central URL : http://repo1.maven.org/maven2/
+Maven Central URL : http://repo1.maven.org/maven2
 
 ```xml
 <dependency>
     <groupId>org.mongeez</groupId>
     <artifactId>mongeez</artifactId>
-    <version>0.9.2</version>
+    <version>0.9.3</version>
 </dependency>
 ```
 
 ### Download mongeez
-repo1.maven.org : http://repo1.maven.org/maven2/org/mongeez/mongeez/
+repo1.maven.org : http://repo1.maven.org/maven2/org/mongeez/mongeez
