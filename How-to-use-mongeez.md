@@ -95,7 +95,7 @@ Maven Central URL : http://repo1.maven.org/maven2
 <dependency>
     <groupId>org.mongeez</groupId>
     <artifactId>mongeez</artifactId>
-    <version>0.9.3</version>
+    <version>0.9.5</version>
 </dependency>
 ```
 
